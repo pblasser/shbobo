@@ -23,6 +23,11 @@ going to this directory in console and type:
 java -jar jish.jar
 ```
 that is, if you have [java](https://www.java.com/en/download/) installed.
+One note, on macosx with securities and stuff, you may need to help the jar and app along by wiping its sandbox nature.
+You can easily do this in terminal, by going to the directory that contains the shbobo-main folder, and running 
+```
+xattr -dr com.apple.quarantine shbobo-main
+```
 
 ## shlisp options
 You can upload a shlisp texte in Fish, or you can use shlisp 
